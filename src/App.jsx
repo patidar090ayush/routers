@@ -1,25 +1,14 @@
-import Create from "./components/Create";
-import Read from "./components/Read";
-import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
+import React from "react";
+import Nav from "./components/Nav";
+import MainRoutes from "./routes/MainRoutes";
 
 const App = () => {
- 
-
   return (
-    <div className="flex w-full min-h-screen bg-gray-500 p-10 gap-10">
-      <Create  />
-      <Read />
-
-      <ToastContainer
-        position="top-right"
-        autoClose={2000}
-        theme="dark"
-        toastStyle={{ zIndex: 9999 }}
-      />
+    <div className="w-screen h-screen bg-gray-800 text-white px-[10%]">
+      <Nav />
+      <MainRoutes />
     </div>
   );
 };
 
 export default App;
-
