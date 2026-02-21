@@ -1,11 +1,27 @@
 import React from 'react'
+import { useNavigate, useParams } from 'react-router-dom';
 
 const ProductDetails = () => {
+  const navigate = useNavigate();
+  const params = useParams();
+  console.log(params)
+
   return (
     <div>
-      <h1>Product Name</h1>
-      <h2>Product Details</h2>
-     <button className='bg-white text-black px-4 py-2 rounded'>Go Back</button>
+      <h1 className='text-4xl font-thin mb-3'>
+        {params.name}
+      </h1>
+
+      <h2 className='text-2xl font-thin mb-2'>
+       Details.. {params.name}
+      </h2>
+
+      <button
+        onClick={() => navigate(-1)}
+        className='bg-white text-black px-4 py-2 rounded'
+      >
+        Go Back
+      </button>
     </div>
   )
 }

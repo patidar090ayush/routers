@@ -3,9 +3,8 @@ import { useNavigate } from "react-router-dom";
 
 const Product = () => {
   const navigate = useNavigate();
-  const navigateHandler = () => {
-    console.log("ghfgh")
-    navigate('/detail');
+  const navigateHandler = (name) => {
+   navigate(`/product/detail/${name}`);
   };
 
   return (
@@ -14,7 +13,7 @@ const Product = () => {
       <div className="mb-5">
         <h1 className="text-2xlfont-thin mb-3">Product 1</h1>
         <button
-          onClick={navigateHandler}
+          onClick={() => navigateHandler("Product 1")}
           className="bg-white text-black px-4 py-2 rounded"
         >
           See Details
@@ -22,9 +21,9 @@ const Product = () => {
       </div>
 
       <div className="mb-5">
-        <h1 className="text-2xlfont-thin mb-3">Product 2</h1>
+        <h1 className="text-2xl font-thin mb-3">Product 2</h1>
         <button
-          onClick={navigateHandler}
+          onClick={() => navigateHandler("Product 2")}
           className="bg-white text-black px-4 py-2 rounded"
         >
           See Details
@@ -32,9 +31,9 @@ const Product = () => {
       </div>
 
       <div className="mb-5">
-        <h1 className="text-2xlfont-thin mb-3">Product 3</h1>
+        <h1 className="text-2xl font-thin mb-3">Product 3</h1>
         <button
-          onClick={navigateHandler}
+          onClick={() => navigateHandler("Product 3")}
           className="bg-white text-black px-4 py-2 rounded"
         >
           See Details
